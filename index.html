@@ -1,0 +1,934 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      FrameHouse | Streaming for original documentaries, indie cinema and short
+      films
+    </title>
+    <meta
+      name="description"
+      content="FrameHouse (framehouse.tv) is a streaming and creator cinema platform for original documentaries, indie features and award-winning short films. Plans from Rs 250 a month. Cancel anytime."
+    />
+    <meta name="theme-color" content="#0A0A0C" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230A0A0C'/%3E%3Cpath d='M6 15 16 6l10 9v11H6z' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M13.5 15.5v6l5.5-3z' fill='%23F59E0B'/%3E%3C/svg%3E"
+    />
+    <style data-emotion="default-ltr-iqcdef-cache-global" data-s="">
+      @font-face {
+        font-family: "Netflix Sans Variable";
+        src:
+          url("https://occ.a.nflxso.net/genc/hawkins/5.29.0/font/netflix-sans-core-variable-full.woff2")
+            format("woff2"),
+          local("Helvetica Neue"),
+          local("Segoe UI"),
+          local("Roboto"),
+          local("Ubuntu");
+        unicode-range:
+          U+0000, U+000D, U+0020-007E, U+00A0-017F, U+0181, U+0186, U+0189-018A,
+          U+018E-0192, U+0194, U+0196-0199, U+019D-01A3, U+01AF-01B9,
+          U+01C0-01C3, U+01CD-01DD, U+01E4-01EB, U+01EE-01F0, U+01F4-01F5,
+          U+01F8-01FF, U+0218-021B, U+021E-0220, U+0226-0227, U+022E-022F,
+          U+0232-0233, U+0237, U+0241-0242, U+0244, U+0248-0249, U+024C-024D,
+          U+0250-0251, U+0253-0254, U+0256-0259, U+025B, U+025F, U+0261, U+0263,
+          U+0268-026A, U+0272, U+0275, U+027D, U+0283, U+0289-028B, U+0292,
+          U+0294, U+02B7, U+02B9, U+02BB-02BC, U+02BE-02BF, U+02C6-02CB,
+          U+02D8-02DD, U+0300-0304, U+0306-030D, U+0312, U+0315, U+031B, U+0323,
+          U+0326-0329, U+032D-032E, U+0331, U+0338, U+0344, U+0358, U+0374-0375,
+          U+037E, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03CE, U+0400-045F,
+          U+0490-0493, U+0496-0497, U+049A-049B, U+04A2-04A3, U+04AE-04B3,
+          U+04B6-04B7, U+04BA-04BB, U+04C0, U+04CF, U+04D4-04D5, U+04D8-04D9,
+          U+04E2-04E3, U+04E8-04E9, U+04EE-04EF, U+058F, U+060B, U+0E3F,
+          U+1DC6-1DC7, U+1E04-1E07, U+1E0C-1E13, U+1E18-1E19, U+1E20-1E25,
+          U+1E28-1E2B, U+1E32-1E37, U+1E3A-1E3F, U+1E42-1E4B, U+1E5A-1E5B,
+          U+1E5E-1E5F, U+1E62-1E63, U+1E6C-1E71, U+1E76-1E77, U+1E7C-1E85,
+          U+1E88-1E89, U+1E92-1E96, U+1E9E, U+1EA0-1EF9, U+2000-200B,
+          U+2010-2027, U+2030-203E, U+2044, U+2070, U+2074-208E, U+20A1-20A4,
+          U+20A6-20AF, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF,
+          U+2103, U+2105, U+2109, U+2113, U+2116-2117, U+2120-2122, U+2126,
+          U+212E, U+2153-215E, U+2190-2199, U+21A8, U+21B8-21B9, U+21D2, U+21D4,
+          U+21E7, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+2219-221A,
+          U+221E-2220, U+2229, U+222B, U+2248, U+2260-2261, U+2264-2265, U+2302,
+          U+2310, U+2320-2321, U+2500, U+2502, U+250C, U+2510, U+2514, U+2518,
+          U+251C, U+2524, U+252C, U+2534, U+253C, U+2550-256C, U+2580, U+2584,
+          U+2588, U+258C, U+2590-2593, U+25A0-25A1, U+25AA-25AC, U+25B2-25B3,
+          U+25B6-25B7, U+25BA, U+25BC-25BD, U+25C0-25C1, U+25C4, U+25C6-25CB,
+          U+25CE-25D1, U+25D8-25D9, U+25E2-25E6, U+25EF, U+2605-2606, U+2609,
+          U+260E-260F, U+261C, U+261E, U+263A-263D, U+2640-2642, U+2660-2661,
+          U+2663-266D, U+266F, U+2C64, U+2E3A, U+A78B-A78C, U+A790-A791,
+          U+FB00-FB04, U+FE45-FE46, U+FEFF, U+FFFD;
+        font-weight: 100 900;
+        font-stretch: 50% 125%;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Netflix Sans Debug";
+        src:
+          url("https://occ.a.nflxso.net/genc/hawkins/5.29.0/font/netflix-sans-debug-variable-full.woff2")
+            format("woff2"),
+          local("Helvetica Neue"),
+          local("Segoe UI"),
+          local("Roboto"),
+          local("Ubuntu");
+        unicode-range:
+          U+0000, U+000D, U+0020-007E, U+00A0-017F, U+0181, U+0186, U+0189-018A,
+          U+018E-0192, U+0194, U+0196-0199, U+019D-01A3, U+01AF-01B9,
+          U+01C0-01C3, U+01CD-01DD, U+01E4-01EB, U+01EE-01F0, U+01F4-01F5,
+          U+01F8-01FF, U+0218-021B, U+021E-0220, U+0226-0227, U+022E-022F,
+          U+0232-0233, U+0237, U+0241-0242, U+0244, U+0248-0249, U+024C-024D,
+          U+0250-0251, U+0253-0254, U+0256-0259, U+025B, U+025F, U+0261, U+0263,
+          U+0268-026A, U+0272, U+0275, U+027D, U+0283, U+0289-028B, U+0292,
+          U+0294, U+02B7, U+02B9, U+02BB-02BC, U+02BE-02BF, U+02C6-02CB,
+          U+02D8-02DD, U+0300-0304, U+0306-030D, U+0312, U+0315, U+031B, U+0323,
+          U+0326-0329, U+032D-032E, U+0331, U+0338, U+0344, U+0358, U+0374-0375,
+          U+037E, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03CE, U+0400-045F,
+          U+0490-0493, U+0496-0497, U+049A-049B, U+04A2-04A3, U+04AE-04B3,
+          U+04B6-04B7, U+04BA-04BB, U+04C0, U+04CF, U+04D4-04D5, U+04D8-04D9,
+          U+04E2-04E3, U+04E8-04E9, U+04EE-04EF, U+058F, U+060B, U+0E3F,
+          U+1DC6-1DC7, U+1E04-1E07, U+1E0C-1E13, U+1E18-1E19, U+1E20-1E25,
+          U+1E28-1E2B, U+1E32-1E37, U+1E3A-1E3F, U+1E42-1E4B, U+1E5A-1E5B,
+          U+1E5E-1E5F, U+1E62-1E63, U+1E6C-1E71, U+1E76-1E77, U+1E7C-1E85,
+          U+1E88-1E89, U+1E92-1E96, U+1E9E, U+1EA0-1EF9, U+2000-200B,
+          U+2010-2027, U+2030-203E, U+2044, U+2070, U+2074-208E, U+20A1-20A4,
+          U+20A6-20AF, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA, U+20BC-20BF,
+          U+2103, U+2105, U+2109, U+2113, U+2116-2117, U+2120-2122, U+2126,
+          U+212E, U+2153-215E, U+2190-2199, U+21A8, U+21B8-21B9, U+21D2, U+21D4,
+          U+21E7, U+2202, U+2206, U+220F, U+2211-2212, U+2215, U+2219-221A,
+          U+221E-2220, U+2229, U+222B, U+2248, U+2260-2261, U+2264-2265, U+2302,
+          U+2310, U+2320-2321, U+2500, U+2502, U+250C, U+2510, U+2514, U+2518,
+          U+251C, U+2524, U+252C, U+2534, U+253C, U+2550-256C, U+2580, U+2584,
+          U+2588, U+258C, U+2590-2593, U+25A0-25A1, U+25AA-25AC, U+25B2-25B3,
+          U+25B6-25B7, U+25BA, U+25BC-25BD, U+25C0-25C1, U+25C4, U+25C6-25CB,
+          U+25CE-25D1, U+25D8-25D9, U+25E2-25E6, U+25EF, U+2605-2606, U+2609,
+          U+260E-260F, U+261C, U+261E, U+263A-263D, U+2640-2642, U+2660-2661,
+          U+2663-266D, U+266F, U+2C64, U+2E3A, U+A78B-A78C, U+A790-A791,
+          U+FB00-FB04, U+FE45-FE46, U+FEFF, U+FFFD;
+        font-weight: 100 900;
+        font-stretch: 50% 125%;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Netflix Sans Mono";
+        src: url("https://occ.a.nflxso.net/genc/hawkins/5.29.0/font/netflix-sans-mono-variable-full.woff2")
+          format("woff2");
+        unicode-range:
+          U+0000, U+000D, U+0020-007E, U+00A0-017F, U+0181, U+0186, U+0189-018A,
+          U+018E-0192, U+0194, U+0196-0199, U+019D-01A3, U+01AF-01B9,
+          U+01C0-01C3, U+01CD-01DD, U+01E4-01EB, U+01EE-01F0, U+01F4-01F5,
+          U+01F8-01FF, U+0218-021B, U+021E-0220, U+0226-0227, U+022E-022F,
+          U+0232-0233, U+0237, U+0241-0242, U+0244, U+0248-0249, U+024C-024D,
+          U+0250-0251, U+0253-0254, U+0256-0259, U+025B, U+025F, U+0261, U+0263,
+          U+0268-026A, U+0272, U+0275, U+027D, U+0283, U+0289-028B, U+0292,
+          U+0294, U+02B7, U+02B9, U+02BB-02BC, U+02BE-02BF, U+02C6-02CB,
+          U+02D8-02DD, U+0300-0304, U+0306-030D, U+0312, U+0315, U+031B, U+0323,
+          U+0326-0329, U+032D-032E, U+0331, U+0338, U+0358, U+058F, U+060B,
+          U+0E3F, U+1DC6-1DC7, U+1E04-1E07, U+1E0C-1E13, U+1E18-1E19,
+          U+1E20-1E25, U+1E28-1E2B, U+1E32-1E37, U+1E3A-1E3F, U+1E42-1E4B,
+          U+1E5A-1E5B, U+1E5E-1E5F, U+1E62-1E63, U+1E6C-1E71, U+1E76-1E77,
+          U+1E7C-1E85, U+1E88-1E89, U+1E92-1E96, U+1E9E, U+1EA0-1EF9,
+          U+2000-200B, U+2010-2027, U+2030-203E, U+2044, U+2070, U+2074-208E,
+          U+20A1-20A4, U+20A6-20AF, U+20B1-20B2, U+20B4-20B5, U+20B8-20BA,
+          U+20BC-20BF, U+2103, U+2105, U+2109, U+2113, U+2116-2117, U+2120-2122,
+          U+2126, U+212E, U+2153-215E, U+2190-2199, U+21A8, U+21B8-21B9, U+21D2,
+          U+21D4, U+21E7, U+2202, U+2206, U+220F, U+2211-2212, U+2215,
+          U+2219-221A, U+221E-2220, U+2229, U+222B, U+2248, U+2260-2261,
+          U+2264-2265, U+2302, U+2310, U+2320-2321, U+2500, U+2502, U+250C,
+          U+2510, U+2514, U+2518, U+251C, U+2524, U+252C, U+2534, U+253C,
+          U+2550-256C, U+2580, U+2584, U+2588, U+258C, U+2590-2593, U+25A0-25A1,
+          U+25AA-25AC, U+25B2-25B3, U+25B6-25B7, U+25BA, U+25BC-25BD,
+          U+25C0-25C1, U+25C4, U+25C6-25CB, U+25CE-25D1, U+25D8-25D9,
+          U+25E2-25E6, U+25EF, U+2605-2606, U+2609, U+260E-260F, U+261C, U+261E,
+          U+263A-263D, U+2640-2642, U+2660-2661, U+2663-266D, U+266F, U+2C64,
+          U+2E3A, U+A78B-A78C, U+A790-A791, U+FB00-FB04, U+FE45-FE46, U+FEFF,
+          U+FFFD;
+        font-weight: 100 900;
+        font-stretch: 100% 100%;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Netflix Sans Variable";
+        src:
+          url("https://occ.a.nflxso.net/genc/hawkins/5.29.0/font/netflix-sans-arabic-variable-subset.woff2")
+            format("woff2"),
+          local("Helvetica Neue"),
+          local("Segoe UI"),
+          local("Roboto"),
+          local("Ubuntu");
+        unicode-range:
+          U+060C, U+0615, U+061B, U+061F, U+0621-063A, U+0640-0656, U+0658-065B,
+          U+0660-0671, U+0679, U+067C, U+067E, U+0681, U+0685-0686, U+0688-0689,
+          U+0691-0696, U+0698, U+069A, U+06A0-06A1, U+06A4-06A5, U+06A8-06A9,
+          U+06AB, U+06AD, U+06AF, U+06B5-06B6, U+06BA, U+06BC-06BE, U+06C0-06C3,
+          U+06C6-06C9, U+06CB-06D5, U+06F0-06F9, U+0762-0763, U+200C-200F,
+          U+202A-202E, U+25CC, U+274A, U+FB50-FB51, U+FB56-FB59, U+FB66-FB6D,
+          U+FB7A-FB7D, U+FB88-FB95, U+FB9E-FB9F, U+FBA4-FBB1, U+FBD3-FBDC,
+          U+FBDE-FBDF, U+FBE2-FBE9, U+FBFC-FBFF, U+FC5E-FC63, U+FDF2,
+          U+FE80-FEFC;
+        font-weight: 100 900;
+        font-stretch: 50% 125%;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Netflix Sans Variable";
+        src:
+          url("https://occ.a.nflxso.net/genc/hawkins/5.29.0/font/netflix-sans-hebrew-variable-subset.woff2")
+            format("woff2"),
+          local("Helvetica Neue"),
+          local("Segoe UI"),
+          local("Roboto"),
+          local("Ubuntu");
+        unicode-range:
+          U+05B0-05C5, U+05C7, U+05D0-05EA, U+05F0-05F4, U+200C-200F,
+          U+202A-202E, U+2060, U+25CC, U+FB1D, U+FB1F, U+FB2A-FB36, U+FB38-FB3C,
+          U+FB3E, U+FB40-FB41, U+FB43-FB44, U+FB46-FB4E;
+        font-weight: 100 900;
+        font-stretch: 50% 125%;
+        font-display: swap;
+      }
+
+      @font-face {
+        font-family: "Netflix Sans Variable";
+        src:
+          url("https://occ.a.nflxso.net/genc/hawkins/5.29.0/font/netflix-sans-thai-variable-subset.woff2")
+            format("woff2"),
+          local("Helvetica Neue"),
+          local("Segoe UI"),
+          local("Roboto"),
+          local("Ubuntu");
+        unicode-range:
+          U+0E01-0E3A, U+0E40-0E5B, U+200C-200F, U+202A-202E, U+2060, U+25CC;
+        font-weight: 100 900;
+        font-stretch: 50% 125%;
+        font-display: swap;
+      }
+    </style>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="body">
+      <div>
+        <div class="body__1">
+          <div class="header__gradient">
+            <div class="_header">
+              <div class="header">
+                <header class="site-header">
+                  <div class="_logo">
+                    <span class="logo">
+                      <img
+                        src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9Ii0zMCAtMzAgNzg4IDIyMCIgd2lkdGg9Ijc4OCIgaGVpZ2h0PSIyMjAiIHhtbG5zOmMycGE9Imh0dHA6Ly9jMnBhLm9yZy9tYW5pZmVzdCI+CjxzdmcgeD0iMCIgeT0iMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjE2MCI+PHBhdGggZD0iTTEwIDE2MFYxMEg2ME0xMCA3Nkg1MiIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIwIi8+PC9zdmc+CjxzdmcgeD0iNzIiIHk9IjAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIxNjAiPjxwYXRoIGQ9Ik0xMCAxNjBWMTBINTBWODBIMTBNMzMgODBMNDkgMTY1IiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjAiLz48L3N2Zz4KPHN2ZyB4PSIxNDQiIHk9IjAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIxNjAiPjxwYXRoIGQ9Ik0xMCAxNjBWMTBINTBWMTYwTTEwIDEwMEg1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIwIi8+PC9zdmc+CjxzdmcgeD0iMjE2IiB5PSIwIiB3aWR0aD0iODAiIGhlaWdodD0iMTYwIj48cGF0aCBkPSJNMTAgMTYwVjEwTDQwIDg1TDcwIDEwVjE2MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIwIi8+PC9zdmc+CjxzdmcgeD0iMzA4IiB5PSIwIiB3aWR0aD0iNjAiIGhlaWdodD0iMTYwIj48cGF0aCBkPSJNNjAgMTBIMTBWMTUwSDYwTTEwIDgwSDUyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmZmZmZmYiIHN0cm9rZS13aWR0aD0iMjAiLz48L3N2Zz4KPHN2ZyB4PSIzODAiIHk9IjAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIxNjAiPjxwYXRoIGQ9Ik0xMCAwVjE2ME01MCAwVjE2ME0xMCA4MEg1MCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjc5MjFlIiBzdHJva2Utd2lkdGg9IjIwIi8+PC9zdmc+CjxzdmcgeD0iNDUyIiB5PSIwIiB3aWR0aD0iNjAiIGhlaWdodD0iMTYwIj48cGF0aCBkPSJNMTAgMzBRMTAgMTAgMzAgMTBRNTAgMTAgNTAgMzBWMTMwUTUwIDE1MCAzMCAxNTBRMTAgMTUwIDEwIDEzMFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2Y3OTIxZSIgc3Ryb2tlLXdpZHRoPSIyMCIvPjwvc3ZnPgo8c3ZnIHg9IjUyNCIgeT0iMCIgd2lkdGg9IjYwIiBoZWlnaHQ9IjE2MCI+PHBhdGggZD0iTTEwIDBWMTMwUTEwIDE1MCAzMCAxNTBRNTAgMTUwIDUwIDEzMFYwIiBmaWxsPSJub25lIiBzdHJva2U9IiNmNzkyMWUiIHN0cm9rZS13aWR0aD0iMjAiLz48L3N2Zz4KPHN2ZyB4PSI1OTYiIHk9IjAiIHdpZHRoPSI2MCIgaGVpZ2h0PSIxNjAiPjxwYXRoIGQ9Ik01NiAxMEgxMFY4MEg1MFYxNTBINCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZjc5MjFlIiBzdHJva2Utd2lkdGg9IjIwIi8+PC9zdmc+CjxzdmcgeD0iNjY4IiB5PSIwIiB3aWR0aD0iNjAiIGhlaWdodD0iMTYwIj48cGF0aCBkPSJNNjAgMTBIMTBWMTUwSDYwTTEwIDgwSDUyIiBmaWxsPSJub25lIiBzdHJva2U9IiNmNzkyMWUiIHN0cm9rZS13aWR0aD0iMjAiLz48L3N2Zz4KPG1ldGFkYXRhPjxjMnBhOm1hbmlmZXN0PkFBQVdnbXAxYldJQUFBQWVhblZ0WkdNeWNHRUFFUUFRZ0FBQXFnQTRtM0VEWXpKd1lRQUFBQlpjYW5WdFlnQUFBRWRxZFcxa1l6SnRZUUFSQUJDQUFBQ3FBRGliY1FOMWNtNDZZekp3WVRvMk4yUTFNemt4TVMxa01URmlMVFJrTkdRdFlXTXlaaTAxWmpkbFpqVTBNMlJrWldFQUFBQURsMnAxYldJQUFBQXBhblZ0WkdNeVlYTUFFUUFRZ0FBQXFnQTRtM0VEWXpKd1lTNWhjM05sY25ScGIyNXpBQUFBQUx4cWRXMWlBQUFBUkdwMWJXUmpZbTl5QUJFQUVJQUFBS29BT0p0eEUyTXljR0V1YVc1bmNtVmthV1Z1ZEM1Mk13QUFBQUFZWXpKemFMSDVESXY1anFMR3NMam9Bdjl5OWpZQUFBQndZMkp2Y3FOcFpHTTZabTl5YldGMGJXbHRZV2RsTDNOMlp5dDRiV3hxYVc1emRHRnVZMlZKUkhnc2VHMXdPbWxwWkRwak5ETXpOR1psT1MxaVptRTVMVFEyTldRdFlUSmhNeTFsTkdJNFpXUm1aVEl3WVROc2NtVnNZWFJwYjI1emFHbHdhSEJoY21WdWRFOW1BQUFCNG1wMWJXSUFBQUJCYW5WdFpHTmliM0lBRVFBUWdBQUFxZ0E0bTNFVFl6SndZUzVoWTNScGIyNXpMbll5QUFBQUFCaGpNbk5vaE5XbWVGb09FMUdleUg0U1JxV01od0FBQVpsalltOXlvbWRoWTNScGIyNXpncUptWVdOMGFXOXVhMk15Y0dFdWIzQmxibVZrYW5CaGNtRnRaWFJsY25PaGEybHVaM0psWkdsbGJuUnpnYUpqZFhKc2VDMXpaV3htSTJwMWJXSm1QV015Y0dFdVlYTnpaWEowYVc5dWN5OWpNbkJoTG1sdVozSmxaR2xsYm5RdWRqTmthR0Z6YUZnZ0VsMXN1SFpVQVFKNmVORDVJZmg0ZjZkVndWakUxOFBhc3hIV3cwY25kRW1rWm1GamRHbHZibmdkWTI5dExtRnVkR2h5YjNCcFl5NWpiR0YxWkdVdWNISnZkbWxrWldScWNHRnlZVzFsZEdWeWM2RjRIMk52YlM1aGJuUm9jbTl3YVdNdWIzSnBaMmx1TFdOdmJtWnBaR1Z1WTJWbmRXNXJibTkzYm10a1pYTmpjbWx3ZEdsdmJuaG1RMnhoZFdSbElIQnliM1pwWkdWa0lIUm9hWE1nWm1sc1pTQmhkQ0IwYUdVZ2NtVnhkV1Z6ZENCdlppQmhJSFZ6WlhJZ1lXNWtJRzFoZVNCb1lYWmxJR055WldGMFpXUWdiM0lnYlc5a2FXWnBaV1FnZEdobElHWnBiR1VnWTI5dWRHVnVkSE11YlhOdlpuUjNZWEpsUVdkbGJuU2haRzVoYldWbVEyeGhkV1JsY21Gc2JFRmpkR2x2Ym5OSmJtTnNkV1JsWlBVQUFBRElhblZ0WWdBQUFFQnFkVzFrWTJKdmNnQVJBQkNBQUFDcUFEaWJjUk5qTW5CaExtaGhjMmd1WkdGMFlRQUFBQUFZWXpKemFJRGpyL1BYZXJnazZEK2lSWGhFUFR3QUFBQ0FZMkp2Y3FWallXeG5abk5vWVRJMU5tTndZV1JNQUFBQUFBQUFBQUFBQUFBQVpHaGhjMmhZSURPTE5FczVLWmgvTWVrL0MyVDhnM3U0Z2JmK3R5UmpQaWduMitaYmtmVFpaRzVoYldWdWFuVnRZbVlnYldGdWFXWmxjM1JxWlhoamJIVnphVzl1YzRHaVpYTjBZWEowR1FZTlpteGxibWQwYUJrZUJBQUFBajVxZFcxaUFBQUFKMnAxYldSak1tTnNBQkVBRUlBQUFLb0FPSnR4QTJNeWNHRXVZMnhoYVcwdWRqSUFBQUFDRDJOaWIzS2xZMkZzWjJaemFHRXlOVFpwYzJsbmJtRjBkWEpsZUUxelpXeG1JMnAxYldKbVBTOWpNbkJoTDNWeWJqcGpNbkJoT2pZM1pEVXpPVEV4TFdReE1XSXROR1EwWkMxaFl6Sm1MVFZtTjJWbU5UUXpaR1JsWVM5ak1uQmhMbk5wWjI1aGRIVnlaV3BwYm5OMFlXNWpaVWxFZUN4NGJYQTZhV2xrT2pabU1qUTBNV00zTFdaak5qY3RORGRsWVMwNE5XVm1MVE0xTmpaa1pEQTNOMk0zTW5KamNtVmhkR1ZrWDJGemMyVnlkR2x2Ym5PRG9tTjFjbXg0TFhObGJHWWphblZ0WW1ZOVl6SndZUzVoYzNObGNuUnBiMjV6TDJNeWNHRXVhVzVuY21Wa2FXVnVkQzUyTTJSb1lYTm9XQ0FTWFd5NGRsUUJBbnA0MFBraCtIaC9wMVhCV01UWHc5cXpFZGJEUnlkMFNhSmpkWEpzZUNwelpXeG1JMnAxYldKbVBXTXljR0V1WVhOelpYSjBhVzl1Y3k5ak1uQmhMbUZqZEdsdmJuTXVkakprYUdGemFGZ2d6aStnQ0xOcUUzc29Ca0VEQUwwbVRFd3F0dEsxNjQrbEdvSmhzanl3NjlXaVkzVnliSGdwYzJWc1ppTnFkVzFpWmoxak1uQmhMbUZ6YzJWeWRHbHZibk12WXpKd1lTNW9ZWE5vTG1SaGRHRmthR0Z6YUZnZ3lNNEdNTURBNkFUYmx6T3Yvd2c3cFMrYVozWGtTYngxN216Um8xcXNnYlYwWTJ4aGFXMWZaMlZ1WlhKaGRHOXlYMmx1Wm0ralpHNWhiV1Z2UVc1MGFISnZjR2xqSUVacGJHVnpaM1psY25OcGIyNWxNUzR3TGpCcmMzQmxZMVpsY25OcGIyNWxNaTQwTGpBQUFCQTRhblZ0WWdBQUFDaHFkVzFrWXpKamN3QVJBQkNBQUFDcUFEaWJjUU5qTW5CaExuTnBaMjVoZEhWeVpRQUFBQkFJWTJKdmN0S0VXUUlTb2dFbUdDRlpBZ293Z2dJR01JSUJqYUFEQWdFQ0FoUkE1YUFLN3NJNTBMNjRnL29HUWdVOVoxVVRBREFLQmdncWhrak9QUVFEQXpCSk1SY3dGUVlEVlFRS0V3NUJiblJvY205d2FXTXNJRkJDUXpFdU1Dd0dBMVVFQXhNbFFXNTBhSEp2Y0dsaklFTnZiblJsYm5RZ1EzSmxaR1Z1ZEdsaGJITWdVbTl2ZENCRFFUQWVGdzB5TmpBNE1EY3hPRFF6TlRaYUZ3MHlPREE0TURZeE9UUXpOVFphTUVReEZ6QVZCZ05WQkFvVERrRnVkR2h5YjNCcFl5d2dVRUpETVNrd0p3WURWUVFERXlCQmJuUm9jbTl3YVdNZ1EyeGhkV1JsSUVOdmJuUmxiblFnVTJsbmJtbHVaekJaTUJNR0J5cUdTTTQ5QWdFR0NDcUdTTTQ5QXdFSEEwSUFCSmg2Q212TFVCZ0ZGTlUwdlVLbE9WdEU2ZGpkMTdMNVN1d1gwTGVtRmlzQk0zZGtkLzNjeWp4RkEzUW81UzQ2ZlgwL2loWTBWWjdtZmI5S0Y3MDN0NU9qV0RCV01BNEdBMVVkRHdFQi93UUVBd0lIZ0RBVkJnTlZIU1VFRGpBTUJnb3JCZ0VFQVlQb1hnSUJNQXdHQTFVZEV3RUIvd1FDTUFBd0h3WURWUjBqQkJnd0ZvQVV6bEhpQklGT1pGc2orT1BFejVvK25NSFhYTUl3Q2dZSUtvWkl6ajBFQXdNRFp3QXdaQUl3TVhNZEZKNEJldExMVlk3T1J1RTlub3FiYkFaT1puL2FBclh5VHdGQVpmS3JQenhGMnZQb0pOZjErVUNkZzFYR0FqQndYMXpkOVdHcVlrcW1MNVNGcXcxUXlTanIxekpmcEpNOSsxcmREd1NQTE1PUE9qS3VpWGpvVS9wVVVlRzlSd21oWTNCaFpGa05uZ0FBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQUFBQVBaWVFML2hyd0FtWkdQRk5GdVhGTmFyMnd6WVpOQkxqU1RjRTMyVEFTbzJudHYwa1hNaHk2MGMyelpOMmdtUVg2T0FRZGdINDdjVnBRS0h1Nytna1g5VXJ3Yz08L2MycGE6bWFuaWZlc3Q+PC9tZXRhZGF0YT48L3N2Zz4K"
+                        alt=""
+                      />
+                    </span>
+                  </div>
+                  <div class="header__btn">
+                    <div class="head_btn">
+                      <div class="head__btn">
+                        <div class="btn_head">
+                          <a class="btn btn--small" href="#signin">Sign in</a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </header>
+              </div>
+            </div>
+          </div>
+          <div class="hero">
+            <div class="_hero">
+              <div class="hero__back">
+                <div class="hero__back__gradient"></div>
+                <img
+                  src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=1600&q=60"
+                  alt=""
+                />
+              </div>
+
+              <div class="hero__front">
+                <div class="hero__inner">
+                  <div class="_inner">
+                    <div class="hero__text">
+                      <h1>Unlimited movies, TV shows, and more</h1>
+                      <p class="hero__sub">
+                        Watch anywhere in 4K. Cancel anytime.
+                      </p>
+                    </div>
+                    <div class="_actions _actions_1">
+                      <form action="" class="actions__form actions__form_1">
+                        <h3 class="actions__form_h actions__form_h_1">
+                          Ready to watch? Enter your email to create or restart
+                          your membership.
+                        </h3>
+                        <div class="actions__form_d actions__form_d_1">
+                          <div class="form__section form__section_1">
+                            <label for="" class="form__label form__label_1">
+                              Email address
+                            </label>
+                            <div class="form__input form__input_1">
+                              <input
+                                autocomplete="email"
+                                type="email"
+                                maxlength="50"
+                                name="email"
+                                id=""
+                                class="__input __input_1"
+                              />
+                              <div class="__input__back __input__back_1"></div>
+                            </div>
+                          </div>
+                          <div class="form__btn form__btn_1">
+                            <button class="__btn btn __btn_1">
+                              Get Started
+                              <span class="btn__span btn__span_1">
+                                <svg
+                                  viewBox="0 0 24 24"
+                                  width="24"
+                                  height="24"
+                                  data-icon="ChevronRightMedium"
+                                  data-icon-id=":r4:"
+                                  aria-hidden="true"
+                                  xmlns="http://www.w3.org/2000/svg"
+                                  fill="none"
+                                  role="img"
+                                >
+                                  <path
+                                    fill="#0a0a0c"
+                                    fill-rule="evenodd"
+                                    d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z"
+                                    clip-rule="evenodd"
+                                  ></path>
+                                </svg>
+                              </span>
+                            </button>
+                          </div>
+                        </div>
+                      </form>
+                    </div>
+                  </div>
+                </div>
+                <div class="hero__bottom">
+                  <div class="hero__bottom__back">
+                    <div class="bottom__back"></div>
+                  </div>
+                  <div class="hero__bottom__front"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <main id="top">
+        <div class="container">
+          <section class="section" aria-labelledby="originals-title">
+            <h2 id="originals-title">Trending Originals</h2>
+            <div class="rail">
+              <ul class="rail__list" id="rail-originals">
+                <li class="tile" style="--hue: 30">
+                  <a href="#signin" aria-label="Neon Drift"
+                    ><img
+                      src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Neon Drift</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 20">
+                  <a href="#signin" aria-label="The Glass Foundry"
+                    ><img
+                      src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">The Glass Foundry</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 200">
+                  <a href="#signin" aria-label="Arctic Meridian"
+                    ><img
+                      src="https://images.unsplash.com/photo-1534447677768-be436bb09401?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Arctic Meridian</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 35">
+                  <a href="#signin" aria-label="Analog Soul"
+                    ><img
+                      src="https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Analog Soul</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 250">
+                  <a href="#signin" aria-label="Zero Gravity"
+                    ><img
+                      src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Zero Gravity</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 15">
+                  <a href="#signin" aria-label="Velvet Horizon"
+                    ><img
+                      src="https://images.unsplash.com/photo-1475924156734-496f6cac6ec1?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Velvet Horizon</span></a
+                  >
+                </li>
+              </ul>
+              <button
+                class="rail__btn prev"
+                for="prev"
+                type="button"
+                data-rail="rail-originals"
+                aria-label="Scroll Trending Originals left"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="ChevronLeftMedium"
+                  data-icon-id="_r_a_"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="m8.414 12 7.293 7.293-1.414 1.414-8-8a1 1 0 0 1 0-1.414l8-8 1.414 1.414z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+              <button
+                class="rail__btn next"
+                for="next"
+                type="button"
+                data-rail="rail-originals"
+                aria-label="Scroll Trending Originals right"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="ChevronRightMedium"
+                  data-icon-id="_r_4_"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </section>
+
+          <section class="section" aria-labelledby="docs-title">
+            <h2 id="docs-title">Critically Acclaimed Documentaries</h2>
+            <div class="rail">
+              <ul class="rail__list" id="rail-docs">
+                <li class="tile" style="--hue: 340">
+                  <a href="#signin" aria-label="Soundscapes of Tokyo"
+                    ><img
+                      src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Soundscapes of Tokyo</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 215">
+                  <a href="#signin" aria-label="Brutalist Concrete"
+                    ><img
+                      src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Brutalist Concrete</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 195">
+                  <a href="#signin" aria-label="Deep Ocean Pulse"
+                    ><img
+                      src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Deep Ocean Pulse</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 38">
+                  <a href="#signin" aria-label="The Last Watchmaker"
+                    ><img
+                      src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">The Last Watchmaker</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 25">
+                  <a href="#signin" aria-label="Solaris Protocol"
+                    ><img
+                      src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Solaris Protocol</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 280">
+                  <a href="#signin" aria-label="Midnight Express"
+                    ><img
+                      src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Midnight Express</span></a
+                  >
+                </li>
+              </ul>
+              <button
+                class="rail__btn prev"
+                for="prev"
+                type="button"
+                data-rail="rail-docs"
+                aria-label="Scroll Trending Originals left"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="ChevronLeftMedium"
+                  data-icon-id="_r_a_"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="m8.414 12 7.293 7.293-1.414 1.414-8-8a1 1 0 0 1 0-1.414l8-8 1.414 1.414z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+              <button
+                class="rail__btn next"
+                for="next"
+                type="button"
+                data-rail="rail-docs"
+                aria-label="Scroll Trending Originals right"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="ChevronRightMedium"
+                  data-icon-id="_r_4_"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </section>
+
+          <section class="section" aria-labelledby="shorts-title">
+            <h2 id="shorts-title">Award-Winning Short Films</h2>
+            <div class="rail">
+              <ul class="rail__list" id="rail-shorts">
+                <li class="tile" style="--hue: 45">
+                  <a href="#signin" aria-label="Paper Planes"
+                    ><img
+                      src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Paper Planes</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 230">
+                  <a href="#signin" aria-label="Static Noise"
+                    ><img
+                      src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Static Noise</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 205">
+                  <a href="#signin" aria-label="The Lighthouse Keeper"
+                    ><img
+                      src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">The Lighthouse Keeper</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 32">
+                  <a href="#signin" aria-label="Golden Hour"
+                    ><img
+                      src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Golden Hour</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 210">
+                  <a href="#signin" aria-label="Echoes in Rain"
+                    ><img
+                      src="https://images.unsplash.com/photo-1428592953211-077101b2021b?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Echoes in Rain</span></a
+                  >
+                </li>
+                <li class="tile" style="--hue: 18">
+                  <a href="#signin" aria-label="Parallel Lines"
+                    ><img
+                      src="https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?auto=format&fit=crop&w=640&h=360&q=70"
+                      alt=""
+                      loading="lazy"
+                      width="640"
+                      height="360"
+                      onerror="this.remove()"
+                    /><span class="tile__title">Parallel Lines</span></a
+                  >
+                </li>
+              </ul>
+              <button
+                class="rail__btn prev"
+                for="prev"
+                type="button"
+                data-rail="rail-shorts"
+                aria-label="Scroll Trending Originals left"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="ChevronLeftMedium"
+                  data-icon-id="_r_a_"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="m8.414 12 7.293 7.293-1.414 1.414-8-8a1 1 0 0 1 0-1.414l8-8 1.414 1.414z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+              <button
+                class="rail__btn next"
+                for="next"
+                type="button"
+                data-rail="rail-shorts"
+                aria-label="Scroll Trending Originals right"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  width="24"
+                  height="24"
+                  data-icon="ChevronRightMedium"
+                  data-icon-id="_r_4_"
+                  aria-hidden="true"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  role="img"
+                >
+                  <path
+                    fill="currentColor"
+                    fill-rule="evenodd"
+                    d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z"
+                    clip-rule="evenodd"
+                  ></path>
+                </svg>
+              </button>
+            </div>
+          </section>
+          <section class="section" aria-labelledby="reasons-title">
+            <h2 id="reasons-title">More reasons to join</h2>
+            <ul class="cards">
+              <li class="card">
+                <h3>Enjoy on your TV</h3>
+                <p>
+                  Watch in 4K HDR on smart TVs, game consoles, streaming sticks,
+                  and Blu-ray players.
+                </p>
+              </li>
+              <li class="card">
+                <h3>Download to watch offline</h3>
+                <p>
+                  Save your favorites so you always have something to watch.
+                </p>
+              </li>
+              <li class="card">
+                <h3>Watch everywhere</h3>
+                <p>Stream on your phone, tablet, laptop, and TV.</p>
+              </li>
+              <li class="card">
+                <h3>Create profiles for kids</h3>
+                <p>
+                  Give kids their own space with parental controls, included
+                  with your membership.
+                </p>
+              </li>
+            </ul>
+          </section>
+          <section class="section" aria-labelledby="faq-title">
+            <div class="faq">
+              <h2 class="faq-h">Frequently asked questions</h2>
+            </div>
+            <div class="faq">
+              <ul class="faq-ul">
+                <li class="faq-li">
+                  <h3 class="faq-li-h">
+                    <button class="faq-b">
+                      What is FrameHouse?
+                      <span class="faq-bs">
+                        <span class="faq-bss"></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div class="faq-d">
+                    <span id="" data-uia="">
+                      FrameHouse is a streaming and creator cinema platform for
+                      original documentaries, indie films, and short films, on
+                      thousands of internet-connected devices. Watch as much as
+                      you want, with no ads, for one monthly price.
+                    </span>
+                  </div>
+                </li>
+                <li class="faq-li">
+                  <h3 class="faq-li-h">
+                    <button class="faq-b">
+                      How much does FrameHouse cost?
+                      <span class="faq-bs">
+                        <span class="faq-bss"></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div class="faq-d">
+                    <span id="" data-uia="">
+                      Plans range from Rs&nbsp;250 to Rs&nbsp;1,100 a month. One
+                      fixed fee covers every device.
+                    </span>
+                  </div>
+                </li>
+                <li class="faq-li">
+                  <h3 class="faq-li-h">
+                    <button class="faq-b">
+                      Where can I watch?
+                      <span class="faq-bs">
+                        <span class="faq-bss"></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div class="faq-d">
+                    <span id="" data-uia="">
+                      On framehouse.tv, or in the iOS and Android apps. Download
+                      titles to watch offline.
+                    </span>
+                  </div>
+                </li>
+                <li class="faq-li">
+                  <h3 class="faq-li-h">
+                    <button class="faq-b">
+                      How do I cancel?
+                      <span class="faq-bs">
+                        <span class="faq-bss"></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div class="faq-d">
+                    <span id="" data-uia="">
+                      Cancel online in two clicks. There are no cancellation
+                      fees.
+                    </span>
+                  </div>
+                </li>
+                <li class="faq-li">
+                  <h3 class="faq-li-h">
+                    <button class="faq-b">
+                      What can I watch on FrameHouse?
+                      <span class="faq-bs">
+                        <span class="faq-bss"></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div class="faq-d">
+                    <span id="" data-uia="">
+                      Original documentaries, indie features, and award-winning
+                      short films, with new titles added every week.
+                    </span>
+                  </div>
+                </li>
+                <li class="faq-li">
+                  <h3 class="faq-li-h">
+                    <button class="faq-b">
+                      Is FrameHouse good for kids?
+                      <span class="faq-bs">
+                        <span class="faq-bss"></span>
+                      </span>
+                    </button>
+                  </h3>
+                  <div class="faq-d">
+                    <span id="" data-uia="">
+                      Kids profiles are included. Set a PIN, limit maturity
+                      ratings, and block specific titles.
+                    </span>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </section>
+          <section class="section signup-bottom" id="signin">
+            <div class="_actions _actions_2">
+              <form action="" class="actions__form actions__form_2">
+                <h3 class="actions__form_h actions__form_h_2">
+                  Ready to watch? Enter your email to create or restart your
+                  membership.
+                </h3>
+                <div class="actions__form_d actions__form_d_2">
+                  <div class="form__section form__section_2">
+                    <label for="" class="form__label form__label_2">
+                      Email address
+                    </label>
+                    <div class="form__input form__input_2">
+                      <input
+                        autocomplete="email"
+                        type="email"
+                        maxlength="50"
+                        name="email"
+                        id=""
+                        class="__input __input_2"
+                      />
+                      <div class="__input__back __input__back_2"></div>
+                    </div>
+                  </div>
+                  <div class="form__btn form__btn_2">
+                    <button class="__btn btn __btn_2">
+                      Get Started
+                      <span class="btn__span btn__span_2">
+                        <svg
+                          viewBox="0 0 24 24"
+                          width="24"
+                          height="24"
+                          data-icon="ChevronRightMedium"
+                          data-icon-id=":r4:"
+                          aria-hidden="true"
+                          xmlns="http://www.w3.org/2000/svg"
+                          fill="none"
+                          role="img"
+                        >
+                          <path
+                            fill="#0a0a0c"
+                            fill-rule="evenodd"
+                            d="m15.586 12-7.293 7.293 1.414 1.414 8-8a1 1 0 0 0 0-1.414l-8-8-1.414 1.414z"
+                            clip-rule="evenodd"
+                          ></path>
+                        </svg>
+                      </span>
+                    </button>
+                  </div>
+                </div>
+              </form>
+            </div>
+            <div class="signup__space"></div>
+          </section>
+        </div>
+        <div class="footer">
+          <div class="_footer">
+            <footer class="site-footer">
+              <p><a href="#top">Questions? Contact us.</a></p>
+              <ul class="footer-links">
+                <li><a href="#faq-title">FAQ</a></li>
+                <li><a href="#top">Help Center</a></li>
+                <li><a href="#top">Account</a></li>
+                <li><a href="#top">Creators</a></li>
+                <li><a href="#top">Terms of Use</a></li>
+                <li><a href="#top">Privacy</a></li>
+                <li><a href="#top">Cookie Preferences</a></li>
+                <li><a href="#top">Contact Us</a></li>
+              </ul>
+            </footer>
+          </div>
+        </div>
+      </main>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
