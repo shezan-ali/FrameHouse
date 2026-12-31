@@ -32,7 +32,7 @@ Created to improve my HTML/CSS skills and understand the implementation of moder
 
 ## Live Demo
 
-[View Live Website](https://shezan-ali.github.io/framehouse/)
+[View Live Website](https://shezan-ali.github.io/FrameHouse/)
 
 ## Disclaimer
 
